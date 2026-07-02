@@ -1,0 +1,5 @@
+Introducción
+
+En este apartado se aprenderá a escribir el primer hola mundo, tipos de variables como lo son las nativas y las no primitivas.
+Aprenderemos a convertir los datos y sobre la entrada y salida de datos en consola y en forma grafica.
+Todas las especificaciones y documentaciones necesarias quedan en los comentarios de cada código.
